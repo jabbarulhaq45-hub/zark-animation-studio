@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zark Animation Studio"
+  short_description: "Plan and coordinate original 2D and 3D features"
+  default_prompt: "Use $zark-animation-studio to start or resume my original 80–90 minute Zark TV film, preserve approved designs, and continue the next ready production task."
