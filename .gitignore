@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.blend
+*.blend1
+*.wav
+*.mp3
+*.mp4
+production.json
+STATUS.md
