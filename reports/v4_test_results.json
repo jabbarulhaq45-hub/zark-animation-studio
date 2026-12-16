@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "command": "python -m unittest discover -s tests -v",
+  "passed": true,
+  "test_count": 21,
+  "tests": [
+    "test_budget_and_no_duplicate_submission",
+    "test_image_disabled",
+    "test_nonfinite_budget_rejected",
+    "test_paid_requires_explicit_scope",
+    "test_read_only_credits",
+    "test_schema_and_override",
+    "test_all_roles_tools_and_identity",
+    "test_approval_requires_owner_confirmation_and_actual_artifact",
+    "test_changed_artifact_invalidates_downstream",
+    "test_cli_exit_status",
+    "test_gate_ordering_and_thresholds",
+    "test_plan_is_read_only",
+    "test_record_tampering_blocks",
+    "test_setup_requires_confirmation_and_never_overwrites",
+    "test_symlink_overlap",
+    "test_unsafe_paths",
+    "test_admission_and_missing",
+    "test_cli_status_and_exit_codes",
+    "test_gate_and_explicit_execution",
+    "test_overlap_and_sustained",
+    "test_queue_restart_pause_and_locks"
+  ],
+  "scope": "automated controls and mocked audio; no Windows or live paid API test"
+}

@@ -1,5 +1,14 @@
 # Zark Animation Studio
 
+## Version 4 review branch
+
+This branch adds storage confirmation, artifact approval gates, a resource-aware serial queue, software/role readiness registries, and an audio-only OpenSpeaker MCP adapter. **Main and existing personal installations are unchanged.** Start with [v4 controls](references/v4-controls.md), [audit and limitations](reports/v4_audit.md), and [test evidence](reports/v4_test_results.json).
+
+For new production setup use `scripts/control.py storage-plan` and confirmed `setup`; legacy `studio.py init` remains for compatibility/disposable technical fixtures. No owner creative approvals are supplied by this repository. No Windows connection, live paid audio or complete 40-role artistic automation is claimed.
+
+To install this review version, ask your local agent: “Install Zark Animation Studio from jabbarulhaq45-hub/zark-animation-studio, branch feature/studio-v4, using the repository root as the skill folder. Keep the previous installed version as a backup.” See the usual Codex/Claude locations below. This is a review update; do not merge main automatically.
+
+
 A reusable agent skill for planning and coordinating **original 80–90 minute animated features** in 2D, 3D or a hybrid workflow.
 
 The production agreement uses drawn, modeled, rigged and keyframed final visuals, with AI-generated media restricted to **voiceover, music and sound effects**. Storyboard concept generation requires an explicit request.
@@ -94,7 +103,7 @@ Stages overlap. Keep the 80–90 minute feature goal while first making a 30–6
 
 Reuse approved turnarounds, expression sheets, costumes, palette values, models, rigs, asset versions and voice settings. Hash checks detect changed bytes; they cannot decide whether a face looks correct. Voice identity must also be checked by listening.
 
-No provider adapter is bundled. Verify a provider's official API, access, models, pricing and usage terms before integrating it. Keep credentials in the host's secret store or environment, never in this repository or ordinary project files. Candidate providers mentioned in the instructions are not endorsements or preconfigured connections.
+Version 4 includes an audio-only MCP adapter tested with mocked responses; live provider behavior remains untested. Verify a provider's official API, access, models, pricing and usage terms before integrating it. Keep credentials in the host's secret store or environment, never in this repository or ordinary project files. Candidate providers mentioned in the instructions are not endorsements or preconfigured connections.
 
 ## Verification scope
 

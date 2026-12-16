@@ -5,11 +5,17 @@ description: Develop and coordinate original Zark TV animated features of 80–9
 
 # Zark Animation Studio
 
+## Version 4 control entry points
+
+Read [v4-controls.md](references/v4-controls.md) before setup, approvals, queue execution or audio calls. Preserve all 40 role identities and the 18 stages. Use `scripts/control.py` for new production setup after owner-selected project/tools/cache/backup paths. Use `scripts/scheduler.py` for guarded jobs and `scripts/software.py` for per-host readiness. Use `scripts/audio.py` only for audio/account/task MCP tools. The legacy `studio.py` commands remain available for compatibility and structural checks; they are not a replacement for the v4 workflow.
+
+Owner must approve the brief, screenplay, storyboard, animatic/designs, representative finished sample and final master/publication at their gates. Record actual owner decisions, never inferred approval or model self-approval. Explicit owner authorization is needed before setup creates production folders.
+
 ## Preserve the production agreement
 
 - Target an **80–90 minute feature** unless the user changes it. Treat a short quality test as a sample of the feature, never a replacement for it.
 - Reply in English for planning. Accept story ideas in Urdu, Hindi or English; record the film dialogue language separately.
-- Make final visuals through drawn, modeled, rigged and keyframed animation. Restrict generative media to voices, music and SFX. Generate storyboard concept sketches only when explicitly requested; never substitute generated footage for finished animation.
+- Make final visuals through drawn, modeled, rigged and keyframed animation. Restrict generative media to voices, music and SFX. Use editable conventional drawing for storyboards; do not generate visual media. Keep AI assistance to writing text and authorized voice/music/SFX generation.
 - Create original characters and stories. Learn methods from references rather than copying their characters or plots.
 - Treat 40 names as department responsibilities, not 40 installed workers. Delegate bounded tasks when the host supports agents and authorization covers it; otherwise work sequentially. Never claim parallel work that is not running.
 - Preserve existing user authorization and continue reversible work within scope. Ask only for a decision/access that actually blocks dependent work or a consequential action not already authorized.
@@ -17,7 +23,7 @@ description: Develop and coordinate original Zark TV animated features of 80–9
 ## Start or resume
 
 1. Locate the active film and read production.json, STATUS.md and the latest decision record. Resolve ambiguity only if context does not identify the film.
-2. Initialize a new project with the helper. Save and use a story already supplied; otherwise leave story development waiting for the idea while completing independent setup.
+2. For new production setup first enumerate available storage with control.py, obtain owner-selected separate paths, show the plan and use setup only after path confirmation. Preserve an existing project layout and save supplied ideas. Use legacy init below only for explicitly scoped disposable technical fixtures, not first-run production setup.
 
    ```bash
    python scripts/studio.py init --project /absolute/path/to/film --title "Working title" --mode hybrid
