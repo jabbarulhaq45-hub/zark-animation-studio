@@ -1,0 +1,692 @@
+{
+  "studio": "Zark TV",
+  "roles": [
+    {
+      "name": "Zara",
+      "job": "Production manager",
+      "start": 1,
+      "main": "01-18",
+      "work": "Turns the goal into a practical scope, schedule and resource plan. Assigns work, tracks dependencies, maintains the decision log and reports blockers.",
+      "deliver": "Production brief, schedule, role assignments, budget tracker and progress reports.",
+      "handoff": "You approve scope and spending; every department receives the current plan.",
+      "id": 1,
+      "active_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Ayaan",
+      "job": "Director",
+      "start": 1,
+      "main": "01-18",
+      "work": "Defines storytelling, tone and performance standards. Reviews script, staging, camera choices, acting and final scenes for a consistent film.",
+      "deliver": "Directorial brief, scene notes and creative checkpoint decisions.",
+      "handoff": "Works with Sami, Nora, Rafi, Kai, Iris and all shot departments.",
+      "id": 2,
+      "active_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Ezra",
+      "job": "Pipeline and asset coordinator",
+      "start": 1,
+      "main": "01-18",
+      "work": "Sets naming rules, folders, version labels and asset dependencies. Maintains the current approved files, change log and backup/archive plan.",
+      "deliver": "Asset register, version manifest, handoff folders and archive checklist.",
+      "handoff": "All agents use the same approved files; Hadi handles technical/render execution.",
+      "id": 35,
+      "active_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Hadi",
+      "job": "Technical and rendering lead",
+      "start": 1,
+      "main": "01, 07, 12-13",
+      "work": "Checks the production environment and render workflow. Builds automation, benchmarks representative scenes, manages render settings and resolves failed frames.",
+      "deliver": "Technical setup, benchmark reports, automation scripts, render outputs and logs.",
+      "handoff": "Receives approved assets, animation, simulations and lighting; delivers renders to Ava.",
+      "id": 20,
+      "active_stages": [
+        1,
+        7,
+        12,
+        13
+      ]
+    },
+    {
+      "name": "Sami",
+      "job": "Screenwriter",
+      "start": 2,
+      "main": "02-03",
+      "work": "Creates the premise, characters, story outline and full screenplay. Writes visual action and dialogue that can be staged and animated.",
+      "deliver": "Outline, scene list, screenplay and dialogue revisions.",
+      "handoff": "Rumi reviews the story; Nadia tracks continuity; Rafi boards the approved script.",
+      "id": 3,
+      "active_stages": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Rumi",
+      "job": "Story editor",
+      "start": 2,
+      "main": "02-06",
+      "work": "Tests story structure, motivation, stakes and emotional development. Identifies weak scenes and helps revise the screenplay and animatic.",
+      "deliver": "Story notes, structural revisions and pacing recommendations.",
+      "handoff": "Works with Sami and Ayaan; Iris tests the revised pacing in the animatic.",
+      "id": 26,
+      "active_stages": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Zain",
+      "job": "Researcher",
+      "start": 2,
+      "main": "02-07 as needed",
+      "work": "Researches relevant culture, history, technology, locations and behavior. Separates useful factual references from creative choices.",
+      "deliver": "Research brief, reference list and verified factual notes.",
+      "handoff": "Supplies Sami, Nora, Maya and Omar with relevant references.",
+      "id": 28,
+      "active_stages": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Nadia",
+      "job": "Continuity supervisor",
+      "start": 3,
+      "main": "03-17",
+      "work": "Tracks story time, costume changes, prop states, injuries, geography and character knowledge. Flags mismatches across script, boards, animation and edit.",
+      "deliver": "Continuity bible, scene-state notes and correction list.",
+      "handoff": "Shares notes with design, layout, animation, Iris and Amin.",
+      "id": 27,
+      "active_stages": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "Nora",
+      "job": "Art director",
+      "start": 4,
+      "main": "04-14",
+      "work": "Defines the overall visual language, color palette, shape language and mood. Keeps characters, environments, materials and lighting visually consistent.",
+      "deliver": "Visual style guide, color references and design reviews.",
+      "handoff": "Guides Maya, Omar, Amal, Lina, Noor and Ava.",
+      "id": 4,
+      "active_stages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "name": "Maya",
+      "job": "Character designer",
+      "start": 4,
+      "main": "04-07",
+      "work": "Designs recognizable faces, proportions, silhouettes and expression ranges. Draws front, side and back references and establishes consistent character identity.",
+      "deliver": "Character model sheets, expression sheets and proportion guides.",
+      "handoff": "Dani models from these sheets; Arman, Rayan and Sara use them for rigging and acting.",
+      "id": 5,
+      "active_stages": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Omar",
+      "job": "Environment designer",
+      "start": 4,
+      "main": "04-09",
+      "work": "Designs locations, architecture, roads, landscapes and interiors. Establishes scale, geography and set dressing needed by the story.",
+      "deliver": "Location plans, environment concepts and set/prop design references.",
+      "handoff": "Faris builds the sets; Kai stages scenes in the established geography.",
+      "id": 6,
+      "active_stages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "Amal",
+      "job": "Costume designer",
+      "start": 4,
+      "main": "04-07",
+      "work": "Develops outfits, accessories, fabric choices and costume variations. Connects clothing to personality, setting, function and continuity.",
+      "deliver": "Costume sheets, material notes and outfit-change references.",
+      "handoff": "Sana builds garments; Lina creates their materials; Nadia tracks changes.",
+      "id": 29,
+      "active_stages": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": "Rafi",
+      "job": "Storyboard artist",
+      "start": 5,
+      "main": "05-06",
+      "work": "Translates the screenplay into numbered black-and-white panels. Plans shot framing, poses, expressions, action beats and camera/movement notes.",
+      "deliver": "Storyboard sheets and shot/action annotations tied to script scene IDs.",
+      "handoff": "Iris times the boards; Kai and Rehan translate staging into 3D layout/previs.",
+      "id": 7,
+      "active_stages": [
+        5,
+        6
+      ]
+    },
+    {
+      "name": "Iris",
+      "job": "Animatic and final film editor",
+      "start": 6,
+      "main": "06, 10, 15-17",
+      "work": "First edits storyboard panels and temporary audio into a timed animatic. Later maintains shot timing, assembles finished renders and prepares the final picture edit.",
+      "deliver": "Animatic, edit timeline, shot durations, final picture assembly, titles and credits.",
+      "handoff": "Works with Ayaan throughout; coordinates Ava, Musa, Echo and Adam for finishing.",
+      "id": 8,
+      "active_stages": [
+        6,
+        10,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "name": "Kai",
+      "job": "Camera and layout artist",
+      "start": 5,
+      "main": "05-06, 09-10",
+      "work": "Plans staging, lenses, character placement, camera movement, focus and depth of field. Establishes readable geography and intentional camera continuity.",
+      "deliver": "Camera plan, blocked scenes and approved 3D camera/layout files.",
+      "handoff": "Receives boards and assets; hands scene layout to Rayan, Sara, Bilal and Noor.",
+      "id": 9,
+      "active_stages": [
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Rehan",
+      "job": "Previsualization artist",
+      "start": 6,
+      "main": "06, 09",
+      "work": "Tests difficult action and camera ideas using rough 3D sets and characters. Checks timing, spacing, visibility and transitions before detailed animation.",
+      "deliver": "Previs clips, rough action blocking and camera feasibility notes.",
+      "handoff": "Works with Kai, Iris and Ayaan; supports the animation team.",
+      "id": 30,
+      "active_stages": [
+        6,
+        9
+      ]
+    },
+    {
+      "name": "Dani",
+      "job": "Character modeler",
+      "start": 7,
+      "main": "07",
+      "work": "Builds editable 3D character bodies, faces and modeled accessories from approved designs. Refines forms for the required camera distances.",
+      "deliver": "Character meshes and model files matching the approved reference sheets.",
+      "handoff": "Umair prepares topology/UVs; Lina, Yara, Sana and Arman develop the character asset.",
+      "id": 10,
+      "active_stages": [
+        7
+      ]
+    },
+    {
+      "name": "Faris",
+      "job": "Set and prop modeler",
+      "start": 7,
+      "main": "07-09",
+      "work": "Builds environments, furniture, vehicles, tools and story props. Maintains practical scale, reusable parts and shot-appropriate detail.",
+      "deliver": "Set models, prop library, vehicles and scene-ready environment assets.",
+      "handoff": "Works from Omar and Amal references; delivers to Lina, Kai and effects artists.",
+      "id": 11,
+      "active_stages": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "name": "Umair",
+      "job": "Topology and UV specialist",
+      "start": 7,
+      "main": "07",
+      "work": "Refines mesh structure for deformation and efficient use. Creates UV layouts, checks seams and prepares surfaces for texturing.",
+      "deliver": "Deformation-ready topology, UV layouts and mesh-check reports.",
+      "handoff": "Coordinates Dani and Faris models with Lina materials and Arman rig requirements.",
+      "id": 31,
+      "active_stages": [
+        7
+      ]
+    },
+    {
+      "name": "Lina",
+      "job": "Materials and look-development artist",
+      "start": 7,
+      "main": "07, 12",
+      "work": "Creates surface appearance for skin, fabric, metal, glass, wood and other materials. Tests shading and texture behavior under representative lighting.",
+      "deliver": "Material library, textures and approved look-development tests.",
+      "handoff": "Receives UV-ready assets; works with Nora, Noor, Yara and Sana.",
+      "id": 12,
+      "active_stages": [
+        7,
+        12
+      ]
+    },
+    {
+      "name": "Yara",
+      "job": "Hair and fur grooming artist",
+      "start": 7,
+      "main": "07, 11",
+      "work": "Builds hairstyles, fur, eyebrows and eyelashes from approved designs. Prepares grooming structure and tests appearance before simulation/rendering.",
+      "deliver": "Hair/fur groom assets, density guides and look tests.",
+      "handoff": "Works with Maya, Lina, Zoya, Jude and Noor.",
+      "id": 32,
+      "active_stages": [
+        7,
+        11
+      ]
+    },
+    {
+      "name": "Sana",
+      "job": "Digital clothing artist",
+      "start": 7,
+      "main": "07, 11",
+      "work": "Constructs garments with suitable shape, layers and clearances for animation. Prepares clothing geometry for deformation and simulation.",
+      "deliver": "Garment models, construction references and simulation-ready clothing assets.",
+      "handoff": "Works from Amal designs; coordinates Arman, Zoya, Jude and Lina.",
+      "id": 33,
+      "active_stages": [
+        7,
+        11
+      ]
+    },
+    {
+      "name": "Arman",
+      "job": "Rigging artist",
+      "start": 7,
+      "main": "07-10",
+      "work": "Builds body and face controls, skinning and deformation systems. Makes characters usable for movement, expression and reliable posing.",
+      "deliver": "Tested rigs, control notes, facial controls and deformation tests.",
+      "handoff": "Receives approved topology; delivers rigs to Rayan, Sara and Bilal with Jude support.",
+      "id": 13,
+      "active_stages": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Jude",
+      "job": "Technical animator",
+      "start": 7,
+      "main": "07-11",
+      "work": "Resolves difficult deformation and rig/simulation interactions. Builds corrective setups and checks that animation, clothes and hair work together.",
+      "deliver": "Corrective deformation setups, technical animation fixes and integration tests.",
+      "handoff": "Connects Arman rigs, character animation and Zoya/Fahad simulation requirements.",
+      "id": 34,
+      "active_stages": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "name": "Rayan",
+      "job": "Character animator",
+      "start": 10,
+      "main": "10",
+      "work": "Creates body acting: posture, walking, running, gestures, balance and action. Refines timing, spacing, weight and clear character intent.",
+      "deliver": "Approved character-animation shots and reusable movement where appropriate.",
+      "handoff": "Works from rigs, layouts and dialogue; coordinates Sara, Bilal, Jude and Zoya.",
+      "id": 14,
+      "active_stages": [
+        10
+      ]
+    },
+    {
+      "name": "Sara",
+      "job": "Facial animator",
+      "start": 10,
+      "main": "10",
+      "work": "Animates expressions, eyes, blinks and dialogue mouth shapes. Connects facial performance to body acting and the approved voice delivery.",
+      "deliver": "Facial animation and checked lip sync for each required shot.",
+      "handoff": "Needs approved face rigs and dialogue; coordinates Rayan, Liam and Ayaan.",
+      "id": 15,
+      "active_stages": [
+        10
+      ]
+    },
+    {
+      "name": "Bilal",
+      "job": "Crowd and traffic artist",
+      "start": 9,
+      "main": "09-10",
+      "work": "Plans background people, secondary reactions, vehicles and traffic. Adds movement variation, routes and timing that support the main action.",
+      "deliver": "Crowd/traffic layouts, background-animation passes and route controls.",
+      "handoff": "Works with Kai, Rayan and Faris; maintains continuity with Nadia.",
+      "id": 16,
+      "active_stages": [
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Zoya",
+      "job": "Character simulation artist",
+      "start": 7,
+      "main": "07 setup, 11 final",
+      "work": "Tests and simulates clothing, hair and other character-related secondary motion. Checks collisions, intersections and simulation consistency.",
+      "deliver": "Simulation tests, approved caches and character-effects fixes.",
+      "handoff": "Uses Sana garments, Yara grooms and approved animation; works with Jude and Hadi.",
+      "id": 17,
+      "active_stages": [
+        7,
+        11
+      ]
+    },
+    {
+      "name": "Fahad",
+      "job": "Scene effects artist",
+      "start": 6,
+      "main": "06 planning, 11 final",
+      "work": "Designs required water, smoke, fire, wind, particles, impacts and destruction. Tests effect-heavy moments early and builds final shot effects.",
+      "deliver": "Effects tests, shot setups, simulation caches and effect passes.",
+      "handoff": "Coordinates Kai, Jude, Noor, Hadi and Ava; uses the approved shot timing.",
+      "id": 18,
+      "active_stages": [
+        6,
+        11
+      ]
+    },
+    {
+      "name": "Noor",
+      "job": "Lighting artist",
+      "start": 4,
+      "main": "04 look planning, 12 final",
+      "work": "Develops lighting mood and shot readability. Controls shadows, exposure, separation and lighting continuity across characters and environments.",
+      "deliver": "Lighting references, shot lighting files and approved render tests.",
+      "handoff": "Works with Nora and Lina; hands approved lighting to Hadi and Ava.",
+      "id": 19,
+      "active_stages": [
+        4,
+        12
+      ]
+    },
+    {
+      "name": "Ava",
+      "job": "Compositor",
+      "start": 7,
+      "main": "07 pass planning, 14 final",
+      "work": "Combines rendered layers and effects into finished shots. Refines integration, atmosphere and shot-level finishing while preserving the approved look.",
+      "deliver": "Compositing project files and finished picture shots.",
+      "handoff": "Plans render-pass needs with Hadi; works with Fahad, Noor, Aria and Iris.",
+      "id": 21,
+      "active_stages": [
+        7,
+        14
+      ]
+    },
+    {
+      "name": "Aria",
+      "job": "Colorist",
+      "start": 4,
+      "main": "04 look input, 14 final",
+      "work": "Helps define the intended color treatment and matches finished shots. Maintains consistent contrast, skin appearance and scene mood.",
+      "deliver": "Color references, shot-matching notes and final color treatment.",
+      "handoff": "Works within Nora/Ayaan direction and coordinates Ava, Iris and Adam.",
+      "id": 36,
+      "active_stages": [
+        4,
+        14
+      ]
+    },
+    {
+      "name": "Liam",
+      "job": "Voice director",
+      "start": 3,
+      "main": "03 planning, 06 temporary, 08 final",
+      "work": "Plans voice casting and performance direction. Uses the available audio tool to generate/revise dialogue and checks emotion, pronunciation and timing.",
+      "deliver": "Voice casting notes, approved dialogue tracks, pronunciation guide and pickup list.",
+      "handoff": "Feeds Iris temporary voices; supplies final performances to Sara and Echo.",
+      "id": 22,
+      "active_stages": [
+        3,
+        6,
+        8
+      ]
+    },
+    {
+      "name": "Musa",
+      "job": "Music director",
+      "start": 6,
+      "main": "06 themes, 16 final",
+      "work": "Plans character themes, mood and musical timing. Directs AI music generation, revisions and placement around the approved picture.",
+      "deliver": "Theme sketches, score cues, music edits and music stems.",
+      "handoff": "Works with Ayaan and Iris on spotting; hands finished music to Echo.",
+      "id": 23,
+      "active_stages": [
+        6,
+        16
+      ]
+    },
+    {
+      "name": "Echo",
+      "job": "Sound designer and mixer",
+      "start": 6,
+      "main": "06 temporary, 16 final",
+      "work": "Plans ambience, footsteps, action sounds and transitions. Directs AI sound generation, edits dialogue and balances voices, music and effects.",
+      "deliver": "Sound-effects library, sound edit, final mix and separate audio stems.",
+      "handoff": "Works with Liam, Musa, Iris and Adam; Amin reviews audibility and sync.",
+      "id": 24,
+      "active_stages": [
+        6,
+        16
+      ]
+    },
+    {
+      "name": "Amin",
+      "job": "Quality reviewer",
+      "start": 1,
+      "main": "01 criteria, reviews throughout, 17 final",
+      "work": "Defines review criteria and checks story continuity, assets, animation, renders and audio. Records defects and verifies the required corrections.",
+      "deliver": "QC checklists, issue log, review results and final readiness report.",
+      "handoff": "Uses Nadia continuity notes; sends defects to the responsible agent and reports to Zara.",
+      "id": 25,
+      "active_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Rida",
+      "job": "Localization specialist",
+      "start": 1,
+      "main": "01 language needs, 17 final",
+      "work": "Defines language/subtitle requirements early. Prepares subtitles, translations and alternate-language materials with timing and readability checks.",
+      "deliver": "Checked subtitle files, translation text and localization notes.",
+      "handoff": "Works with Sami, Liam, Iris, Echo and Adam.",
+      "id": 37,
+      "active_stages": [
+        1,
+        17
+      ]
+    },
+    {
+      "name": "Adam",
+      "job": "Mastering and delivery specialist",
+      "start": 1,
+      "main": "01 format needs, 17 final",
+      "work": "Defines delivery targets early and creates final export packages. Checks resolution, frame rate, audio layout, subtitles, credits and playback.",
+      "deliver": "Release master, platform exports, delivery checklist and archive package.",
+      "handoff": "Receives approved picture/audio from Iris and Echo plus subtitles from Rida; Amin checks delivery.",
+      "id": 38,
+      "active_stages": [
+        1,
+        17
+      ]
+    },
+    {
+      "name": "Layla",
+      "job": "Rights and licensing coordinator",
+      "start": 1,
+      "main": "01-18 as assets are chosen",
+      "work": "Records sources and usage permissions for outside models, fonts, music, sounds and other assets. Flags unresolved permissions before release.",
+      "deliver": "Asset-source register, license records, attribution list and unresolved-rights log.",
+      "handoff": "Works with Zara, Ezra, audio/design departments, Adam and Zed.",
+      "id": 39,
+      "active_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "name": "Zed",
+      "job": "Marketing and distribution specialist",
+      "start": 4,
+      "main": "04 brand input, 18 release",
+      "work": "Plans audience-facing branding and release materials. Prepares poster/trailer/thumbnail briefs, descriptions and a release package for the approved film.",
+      "deliver": "Marketing brief, promotional assets, metadata and release checklist.",
+      "handoff": "Works with Zara, Nora, Iris and Adam; publication remains a separate user-authorized action.",
+      "id": 40,
+      "active_stages": [
+        4,
+        18
+      ]
+    }
+  ]
+}
