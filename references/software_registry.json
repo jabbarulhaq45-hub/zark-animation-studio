@@ -1,0 +1,378 @@
+{
+  "schema_version": 1,
+  "software": [
+    {
+      "id": "python",
+      "name": "Python",
+      "executables": [
+        "python3",
+        "python"
+      ],
+      "official_url": "https://www.python.org/downloads/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "executables": [
+        "git"
+      ],
+      "official_url": "https://git-scm.com/downloads",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "executables": [
+        "blender"
+      ],
+      "official_url": "https://www.blender.org/download/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "executables": [
+        "ffmpeg"
+      ],
+      "official_url": "https://ffmpeg.org/download.html",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "ffprobe",
+      "name": "FFprobe",
+      "executables": [
+        "ffprobe"
+      ],
+      "official_url": "https://ffmpeg.org/download.html",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "executables": [
+        "krita"
+      ],
+      "official_url": "https://krita.org/en/download/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "inkscape",
+      "name": "Inkscape",
+      "executables": [
+        "inkscape"
+      ],
+      "official_url": "https://inkscape.org/release/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "executables": [
+        "kdenlive"
+      ],
+      "official_url": "https://kdenlive.org/download/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "libreoffice",
+      "name": "LibreOffice",
+      "executables": [
+        "libreoffice",
+        "soffice"
+      ],
+      "official_url": "https://www.libreoffice.org/download/download-libreoffice/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "executables": [
+        "audacity"
+      ],
+      "official_url": "https://www.audacityteam.org/download/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut",
+      "executables": [
+        "CapCut"
+      ],
+      "official_url": "https://www.capcut.com/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "kitsu",
+      "name": "Kitsu",
+      "executables": [],
+      "official_url": "https://github.com/cgwire/kitsu",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "service configuration required",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "flamenco",
+      "name": "Flamenco",
+      "executables": [
+        "flamenco-manager",
+        "flamenco-worker"
+      ],
+      "official_url": "https://flamenco.blender.org/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "natron",
+      "name": "Natron",
+      "executables": [
+        "Natron",
+        "natron"
+      ],
+      "official_url": "https://natrongithub.github.io/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "opentoonz",
+      "name": "OpenToonz",
+      "executables": [
+        "OpenToonz"
+      ],
+      "official_url": "https://opentoonz.github.io/e/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "materialmaker",
+      "name": "Material Maker",
+      "executables": [
+        "material_maker"
+      ],
+      "official_url": "https://www.materialmaker.org/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "storyboarder",
+      "name": "Storyboarder",
+      "executables": [
+        "Storyboarder"
+      ],
+      "official_url": "https://wonderunit.com/software/storyboarder/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "rigify",
+      "name": "Rigify",
+      "executables": [],
+      "official_url": "https://extensions.blender.org/add-ons/rigify/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "service configuration required",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "rhubarb",
+      "name": "Rhubarb Lip Sync",
+      "executables": [
+        "rhubarb"
+      ],
+      "official_url": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "subtitleedit",
+      "name": "Subtitle Edit",
+      "executables": [
+        "SubtitleEdit"
+      ],
+      "official_url": "https://github.com/SubtitleEdit/subtitleedit",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "mediainfo",
+      "name": "MediaInfo",
+      "executables": [
+        "mediainfo"
+      ],
+      "official_url": "https://mediaarea.net/en/MediaInfo",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "zotero",
+      "name": "Zotero",
+      "executables": [
+        "zotero"
+      ],
+      "official_url": "https://www.zotero.org/download/",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "ardour",
+      "name": "Ardour",
+      "executables": [
+        "ardour"
+      ],
+      "official_url": "https://ardour.org/download.html",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "scenarist",
+      "name": "KIT Scenarist",
+      "executables": [
+        "scenarist"
+      ],
+      "official_url": "https://kitscenarist.ru/en/download.html",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": true,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "CLI detection; GUI workflow unverified",
+      "status": "UNTESTED"
+    },
+    {
+      "id": "openspeaker",
+      "name": "OpenSpeaker",
+      "executables": [],
+      "official_url": "https://openspeaker.ai/developers",
+      "source": "provider URL or PDF; live HTTP availability is separately reported",
+      "optional": false,
+      "tested_versions": [],
+      "license": "verify current vendor terms before installation/use",
+      "installation": "detect first; use official supported installer with existing host authorization; report manual fallback",
+      "automation": "service configuration required",
+      "status": "UNTESTED"
+    }
+  ]
+}

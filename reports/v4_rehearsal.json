@@ -1,0 +1,21 @@
+{
+  "frames": 12,
+  "blender": "4.3.2",
+  "render_engine": "Cycles CPU, denoising disabled",
+  "encode": "FFmpeg H264 + AAC test tone",
+  "resolution": [
+    320,
+    180
+  ],
+  "fps": 24,
+  "duration_seconds": 0.5,
+  "motion_hash_difference": true,
+  "not_tested": [
+    "character quality",
+    "real dialogue",
+    "lip sync",
+    "owner creative approvals",
+    "Windows hardware"
+  ],
+  "initial_failure": "Cloud Blender build lacks OpenImageDenoise; rehearsal fixed by explicitly disabling denoising"
+}
